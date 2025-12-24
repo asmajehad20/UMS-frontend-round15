@@ -1,5 +1,5 @@
 const getUsers = async()=>{
-    const response = await axios.get(`http://ums12.runasp.net/api/users?limit=50`);
+    const response = await axios.get(`https://ums12.runasp.net/api/users?limit=50`);
     console.log(response);
     return response.data;
 } 
@@ -24,7 +24,7 @@ const displayUsers = async()=>{
 
 const deleteUser = async(id)=>{
      console.log(id);
-    const response = await axios.delete(`http://ums12.runasp.net/api/users/${id}`);
+    const response = await axios.delete(`https://ums12.runasp.net/api/users/${id}`);
     console.log(response);
 }
 
